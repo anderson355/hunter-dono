@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HUNTER PRO | Dashboard Imobiliário</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#0b0f17;color:#fff;min-height:100vh}
+header{padding:30px 7%;border-bottom:1px solid #252c39;background:#101622}
+.logo{font-size:25px;font-weight:900}.logo span{color:#24d18b}
+.subtitle{color:#8994a6;margin-top:8px;font-size:13px}
+.container{max-width:1400px;margin:auto;padding:35px 7%}
+.welcome{margin-bottom:30px}.welcome h1{font-size:29px;margin-bottom:10px}
+.welcome p{color:#8994a6;font-size:14px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;margin-bottom:30px}
+.stat{background:#151d2a;border:1px solid #263143;padding:23px;border-radius:12px}
+.stat span{color:#8994a6;font-size:13px}.stat h2{margin-top:12px;font-size:30px;color:#24d18b}
+.toolbar{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:22px;flex-wrap:wrap}
+.toolbar h2{font-size:20px}
+.search{width:100%;max-width:350px;background:#151d2a;border:1px solid #303b4e;color:white;padding:13px 16px;border-radius:8px;outline:none;font-size:14px}
+.search:focus{border-color:#24d18b}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.card{background:#151d2a;border:1px solid #263143;padding:22px;border-radius:13px;transition:.2s}
+.card:hover{border-color:#24d18b;transform:translateY(-3px)}
+.card-top{display:flex;justify-content:space-between;align-items:center}
+.tag{display:inline-block;font-size:10px;color:#24d18b;background:#12382e;padding:7px 10px;border-radius:5px;font-weight:bold}
+.card-id{font-size:10px;color:#657186;font-weight:600}
+.card h3{font-size:17px;line-height:1.5;margin:18px 0}
+.info{border-top:1px solid #293344;padding-top:16px;display:flex;flex-direction:column;gap:15px;margin-bottom:20px}
+.label{display:block;font-size:10px;color:#8994a6;margin-bottom:7px;letter-spacing:1px}
+.info strong{font-size:14px}.price{color:#24d18b;font-size:18px!important}
+.btn{display:block;width:100%;padding:13px;text-align:center;background:#24d18b;color:#07140f;font-size:12px;font-weight:bold;text-decoration:none;border-radius:7px;transition:.2s}
+.btn:hover{background:#19b979}
+.empty{display:none;text-align:center;padding:50px 20px;color:#8994a6;background:#151d2a;border-radius:12px}
+footer{text-align:center;padding:30px;color:#657186;font-size:12px;border-top:1px solid #252c39;margin-top:50px}
+@media(max-width:600px){.container{padding:25px 5%}header{padding:25px 5%}.welcome h1{font-size:23px}.search{max-width:100%}}
+</style>
+</head>
+<body>
+<header>
+    <div class="logo">HUNTER <span>PRO.</span></div>
+    <div class="subtitle">SISTEMA DE PROSPECÇÃO IMOBILIÁRIA</div>
+</header>
+<main class="container">
+    <section class="welcome">
+        <h1>Dashboard de Imóveis</h1>
+        <p>Imóveis identificados em Três Corações - MG. Acompanhe os anúncios encontrados.</p>
+    </section>
+    <section class="stats">
+        <div class="stat"><span>TOTAL DE IMÓVEIS</span><h2>18</h2></div>
+        <div class="stat"><span>LOCALIDADE</span><h2 style="font-size:21px">TRÊS CORAÇÕES</h2></div>
+        <div class="stat"><span>ATUALIZADO EM</span><h2 style="font-size:19px">30/11/2026 às 23:57</h2></div>
+    </section>
+    <section class="toolbar">
+        <h2>Imóveis encontrados</h2>
+        <input type="text" class="search" id="search" placeholder="Pesquisar imóvel, bairro ou preço...">
+    </section>
+    <section class="grid" id="grid">
+    <article class="card"
+        data-id="OLX-1524885961"
+        data-link="https://mg.olx.com.br/regiao-de-pocos-de-caldas-e-varginha/imoveis/casa-venda-em-tres-coracoes-2-quartos-60-m-1524885961"
+        data-search="casa à venda em três corações - 2 quartos | 60 m² três corações a consultar">
+
+        <div class="card-top">
+            <span class="tag">CASA</span>
+            <span class="card-id">OLX-1524885961</span>
+        </div>
+
+        <h3>CASA À VENDA EM TRÊS CORAÇÕES - 2 quartos | 60 m²</h3>
+
+        <div class="info">
+            <div>
+                <span class="label">LOCALIZAÇÃO</span>
+                <strong>Três Corações - MG</strong>
+            </div>
+
+            <div>
+                <span class="label">VALOR</span>
+                <strong class="price">A consultar</strong>
+            </div>
+        </div>
+
+        <a class="btn"
+           href="https://mg.olx.com.br/regiao-de-pocos-de-caldas-e-varginha/imoveis/casa-venda-em-tres-coracoes-2-quartos-60-m-1524885961"
+           target="_blank"
+           rel="noopener noreferrer">
+           VER ANÚNCIO
+        </a>
+
+    </article>
+
+    <article class="card"
+        data-id="OLX-1555075257"
+        data-link="https://mg.olx.com.br/regiao-de-pocos-de-caldas-e-varginha/imoveis/otima-kitnet-em-3-coracoes-mg-b-vilas-boas-1555075257"
+        data-search="otima kitnet em 3 corações mg b vilas boas três corações a consultar">
+
+        <div class="card-top">
+            <span class="tag">KITNET</span>
+            <span class="card-id">OLX-1555075257</span>
+        </div>
+
+        <h3>OTIMA KITNET EM 3 CORAÇÕES MG B VILAS BOAS</h3>
+
+        <div class="info">
+            <div>
+                <span class="label">LOCALIZAÇÃO</span>
+                <strong>Três Corações - MG</strong>
+            </div>
+
+            <div>
+                <span class="label">VALOR</span>
+                <strong class="price">A consultar</strong>
+            </div>
+        </div>
+
+        <a class="btn"
+           href="https://mg.olx.com.br/regiao-de-pocos-de-caldas-e-varginha/imoveis/otima-kitnet-em-3-coracoes-mg-b-vilas-boas-1555075257"
+           target="_blank"
+           rel="noopener noreferrer">
+           VER ANÚNCIO
+        </a>
+
+    </article>
+
+    <article class="card"
+        data-id="OLX-1552506008"
+        data-link="https://mg.olx.com.br/regiao-de-pocos-de-caldas-e-varginha/imoveis/vendo-loft-tres-coracoes-1552506008"
+        data-search="vendo loft três corações  três corações a consultar">
+
+        <div class="card-top">
+            <span class="tag">LOFT</span>
+            <span class="card-id">OLX-1552506008</span>
+        </div>
+
+        <h3>VENDO LOFT TRÊS CORAÇÕES </h3>
+
+        <div class="info">
+            <div>
+                <span class="label">LOCALIZAÇÃO</span>
+                <strong>Três Corações - MG</strong>
+            </div>
+
+            <div>
+                <span class="label">VALOR</span>
+                <strong class="price">A consultar</strong>
+            </div>
+        </div>
+
+        <a class="btn"
+           href="https://mg.olx.com.br/regiao-de-pocos-de-caldas-e-varginha/imoveis/vendo-loft-tres-coracoes-1552506008"
+           target="_blank"
+           rel="noopener noreferrer">
+           VER ANÚNCIO
+        </a>
+
+    </article>
+
+    <article class="card"
+        data-id="OLX-1556560482"
+        data-link="https://mg.olx.com.br/regiao-de-pocos-de-caldas-e-varginha/imoveis/imovel-com-otimo-padrao-casa-no-rio-do-peixe-tres-coracoes-mg-n-31-3-quartos-240m-1556560482"
+        data-search="imóvel com ótimo padrão casa no rio do peixe, tres coracoes - mg, nº 31, 3 quartos, 240m² tres coracoes a consultar">
+
+        <div class="card-top">
+            <span class="tag">CASA</span>
+            <span class="card-id">OLX-1556560482</span>
+        </div>
+
+        <h3>Imóvel com ótimo padrão Casa no Rio do Peixe, Tres Coracoes - MG, Nº 31, 3 quartos, 240m²</h3>
+
+        <div class="info">
+            <div>
+                <span class="label">LOCALIZAÇÃO</span>
+                <strong>Tres Coracoes - MG</strong>
+            </div>
+
+            <div>
+                <span class="label">VALOR</span>
+                <strong class="price">A consultar</strong>
+            </div>
+        </div>
+
+        <a class="btn"
+           href="https://mg.olx.com.br/regiao-de-pocos-de-caldas-e-varginha/imoveis/imovel-com-otimo-padrao-casa-no-rio-do-peixe-tres-coracoes-mg-n-31-3-quartos-240m-1556560482"
+           target="_blank"
+           rel="noopener noreferrer">
+           VER ANÚNCIO
+        </a>
+
+    </article>
+
+    <article class="card"
+        data-id="OLX-1556560509"
+        data-link="https://mg.olx.com.br/regiao-de-pocos-de-caldas-e-varginha/imoveis/imovel-em-destaque-apartamento-no-residencial-dharma-tres-coracoes-mg-apto-403-2-qua-1556560509"
+        data-search="imóvel em destaque apartamento no residencial dharma, tres coracoes - mg, apto 403, 2 qua tres coracoes a consultar">
+
+        <div class="card-top">
+            <span class="tag">APARTAMENTO</span>
+            <span class="card-id">OLX-1556560509</span>
+        </div>
+
+        <h3>Imóvel em destaque Apartamento no Residencial Dharma, Tres Coracoes - MG, Apto 403, 2 qua</h3>
+
+        <div class="info">
+            <div>
+                <span class="label">LOCALIZAÇÃO</span>
+                <strong>Tres Coracoes - MG</strong>
+            </div>
+
+            <div>
+                <span class="label">VALOR</span>
+                <strong class="price">A consultar</strong>
+            </div>
+        </div>
+
+        <a class="btn"
+           href="https://mg.olx.com.br/regiao-de-pocos-de-caldas-e-varginha/imoveis/imovel-em-destaque-apartamento-no-residencial-dharma-tres-coracoes-mg-apto-403-2-qua-1556560509"
+           target="_blank"
+           rel="noopener noreferrer">
+           VER ANÚNCIO
+        </a>
+
+    </article>
+
+    <article class="card"
+        data-id="OLX-1556385446"
+        data-link="https://mg.olx.com.br/regiao-de-pocos-de-caldas-e-varginha/imoveis/imovel-pronto-para-negociar-casa-no-sao-conrado-tres-coracoes-mg-n-779-2-quartos-1-1556385446"
+        data-search="imóvel pronto para negociar casa no sao conrado, tres coracoes - mg, nº 779, 2 quartos, 1 tres coracoes a consultar">
+
+        <div class="card-top">
+            <span class="tag">CASA</span>
+            <span class="card-id">OLX-1556385446</span>
+        </div>
+
+        <h3>Imóvel pronto para negociar Casa no Sao Conrado, Tres Coracoes - MG, Nº 779, 2 quartos, 1</h3>
+
+        <div class="info">
+            <div>
+                <span class="label">LOCALIZAÇÃO</span>
+                <strong>Tres Coracoes - MG</strong>
+            </div>
+
+            <div>
+                <span class="label">VALOR</span>
+                <strong class="price">A consultar</strong>
+            </div>
+        </div>
+
+        <a class="btn"
+           href="https://mg.olx.com.br/regiao-de-pocos-de-caldas-e-varginha/imoveis/imovel-pronto-para-negociar-casa-no-sao-conrado-tres-coracoes-mg-n-779-2-quartos-1-1556385446"
+           target="_blank"
+           rel="noopener noreferrer">
+           VER ANÚNCIO
+        </a>
+
+    </article>
+
+    <article class="card"
+        data-id="OLX-1542982356"
+        data-link="https://mg.olx.com.br/regiao-de-pocos-de-caldas-e-varginha/imoveis/imovel-para-venda-tem-500-metros-quadrados-com-4-quartos-em-sao-conrado-tres-coracoes-1542982356"
+        data-search="imóvel para venda tem 500 metros quadrados com 4 quartos em são conrado - três corações - três corações a consultar">
+
+        <div class="card-top">
+            <span class="tag">IMÓVEL</span>
+            <span class="card-id">OLX-1542982356</span>
+        </div>
+
+        <h3>Imóvel para venda tem 500 metros quadrados com 4 quartos em São Conrado - Três Corações -</h3>
+
+        <div class="info">
+            <div>
+                <span class="label">LOCALIZAÇÃO</span>
+                <strong>Três Corações - MG</strong>
+            </div>
+
+            <div>
+                <span class="label">VALOR</span>
+                <strong class="price">A consultar</strong>
+            </div>
+        </div>
+
+        <a class="btn"
+           href="https://mg.olx.com.br/regiao-de-pocos-de-caldas-e-varginha/imoveis/imovel-para-venda-tem-500-metros-quadrados-com-4-quartos-em-sao-conrado-tres-coracoes-1542982356"
+           target="_blank"
+           rel="noopener noreferrer">
+           VER ANÚNCIO
+        </a>
+
+    </article>
+
+    <article class="card"
+        data-id="OLX-1180915617"
+        data-link="https://mg.olx.com.br/regiao-de-pocos-de-caldas-e-varginha/imoveis/excelente-casa-a-venda-em-tres-coracoes-mg-oportunidade-especial-confira-1180915617"
+        data-search="excelente casa a venda em tres corações mg, oportunidade especial, confira! três corações a consultar">
+
+        <div class="card-top">
+            <span class="tag">CASA</span>
+            <span class="card-id">OLX-1180915617</span>
+        </div>
+
+        <h3>Excelente casa a venda em Tres Corações MG, oportunidade especial, confira!</h3>
+
+        <div class="info">
+            <div>
+                <span class="label">LOCALIZAÇÃO</span>
+                <strong>Três Corações - MG</strong>
+            </div>
+
+            <div>
+                <span class="label">VALOR</span>
+                <strong class="price">A consultar</strong>
+            </div>
+        </div>
+
+        <a class="btn"
+           href="https://mg.olx.com.br/regiao-de-pocos-de-caldas-e-varginha/imoveis/excelente-casa-a-venda-em-tres-coracoes-mg-oportunidade-especial-confira-1180915617"
+           target="_blank"
+           rel="noopener noreferrer">
+           VER ANÚNCIO
+        </a>
+
+    </article>
+
+    <article class="card"
+        data-id="OLX-1539648884"
+        data-link="https://mg.olx.com.br/regiao-de-pocos-de-caldas-e-varginha/imoveis/casa-com-3-quartos-sendo-uma-suite-com-hidro-em-terreno-de-357-m-no-parque-bandeirantes-1539648884"
+        data-search="casa com 3 quartos sendo uma suíte com hidro em terreno de 357 m² no parque bandeirantes três corações, parque bandeirantes a consultar">
+
+        <div class="card-top">
+            <span class="tag">CASA</span>
+            <span class="card-id">OLX-1539648884</span>
+        </div>
+
+        <h3>Casa com 3 quartos sendo uma suíte com hidro em terreno de 357 m² no Parque Bandeirantes</h3>
+
+        <div class="info">
+            <div>
+                <span class="label">LOCALIZAÇÃO</span>
+                <strong>Três Corações, Parque Bandeirantes - MG</strong>
+            </div>
+
+            <div>
+                <span class="label">VALOR</span>
+                <strong class="price">A consultar</strong>
+            </div>
+        </div>
+
+        <a class="btn"
+           href="https://mg.olx.com.br/regiao-de-pocos-de-caldas-e-varginha/imoveis/casa-com-3-quartos-sendo-uma-suite-com-hidro-em-terreno-de-357-m-no-parque-bandeirantes-1539648884"
+           target="_blank"
+           rel="noopener noreferrer">
+           VER ANÚNCIO
+        </a>
+
+    </article>
+
+    <article class="card"
+        data-id="OLX-1548539813"
+        data-link="https://mg.olx.com.br/belo-horizonte-e-regiao/imoveis/vende-se-casa-no-bairro-tres-coracoes-santa-luzia-1548539813"
+        data-search="vende-se casa no bairro três corações, santa luzia três corações a consultar">
+
+        <div class="card-top">
+            <span class="tag">CASA</span>
+            <span class="card-id">OLX-1548539813</span>
+        </div>
+
+        <h3>Vende-se casa no bairro três corações, santa luzia</h3>
+
+        <div class="info">
+            <div>
+                <span class="label">LOCALIZAÇÃO</span>
+                <strong>Três Corações - MG</strong>
+            </div>
+
+            <div>
+                <span class="label">VALOR</span>
+                <strong class="price">A consultar</strong>
+            </div>
+        </div>
+
+        <a class="btn"
+           href="https://mg.olx.com.br/belo-horizonte-e-regiao/imoveis/vende-se-casa-no-bairro-tres-coracoes-santa-luzia-1548539813"
+           target="_blank"
+           rel="noopener noreferrer">
+           VER ANÚNCIO
+        </a>
+
+    </article>
+
+    <article class="card"
+        data-id="OLX-1519396359"
+        data-link="https://mg.olx.com.br/regiao-de-pocos-de-caldas-e-varginha/imoveis/casa-residencial-3-dormitorio-s-1-vaga-s-de-garagem-60m-faca-sua-proposta-1519396359"
+        data-search="casa, residencial, 3 dormitório(s), 1 vaga(s) de garagem - 60m² - faça sua proposta três corações, vila amoreli a consultar">
+
+        <div class="card-top">
+            <span class="tag">CASA</span>
+            <span class="card-id">OLX-1519396359</span>
+        </div>
+
+        <h3>Casa, Residencial, 3 dormitório(s), 1 vaga(s) de garagem - 60m² - faça sua proposta</h3>
+
+        <div class="info">
+            <div>
+                <span class="label">LOCALIZAÇÃO</span>
+                <strong>Três Corações, Vila Amoreli - MG</strong>
+            </div>
+
+            <div>
+                <span class="label">VALOR</span>
+                <strong class="price">A consultar</strong>
+            </div>
+        </div>
+
+        <a class="btn"
+           href="https://mg.olx.com.br/regiao-de-pocos-de-caldas-e-varginha/imoveis/casa-residencial-3-dormitorio-s-1-vaga-s-de-garagem-60m-faca-sua-proposta-1519396359"
+           target="_blank"
+           rel="noopener noreferrer">
+           VER ANÚNCIO
+        </a>
+
+    </article>
+
+    <article class="card"
+        data-id="OLX-1549972817"
+        data-link="https://mg.olx.com.br/regiao-de-pocos-de-caldas-e-varginha/imoveis/casa-2-quartos-aquecedor-solar-e-hidromassagem-em-tres-coracoes-sao-conrado-1549972817"
+        data-search="casa 2 quartos, aquecedor solar e hidromassagem em três corações - são conrado três corações a consultar">
+
+        <div class="card-top">
+            <span class="tag">CASA</span>
+            <span class="card-id">OLX-1549972817</span>
+        </div>
+
+        <h3>Casa 2 quartos, aquecedor solar e hidromassagem em Três Corações - São Conrado</h3>
+
+        <div class="info">
+            <div>
+                <span class="label">LOCALIZAÇÃO</span>
+                <strong>Três Corações - MG</strong>
+            </div>
+
+            <div>
+                <span class="label">VALOR</span>
+                <strong class="price">A consultar</strong>
+            </div>
+        </div>
+
+        <a class="btn"
+           href="https://mg.olx.com.br/regiao-de-pocos-de-caldas-e-varginha/imoveis/casa-2-quartos-aquecedor-solar-e-hidromassagem-em-tres-coracoes-sao-conrado-1549972817"
+           target="_blank"
+           rel="noopener noreferrer">
+           VER ANÚNCIO
+        </a>
+
+    </article>
+
+    <article class="card"
+        data-id="OLX-1496547652"
+        data-link="https://mg.olx.com.br/regiao-de-pocos-de-caldas-e-varginha/imoveis/casa-a-venda-cinturao-verde-tres-coracoes-1496547652"
+        data-search="casa à venda - cinturão verde, três corações três corações a consultar">
+
+        <div class="card-top">
+            <span class="tag">CASA</span>
+            <span class="card-id">OLX-1496547652</span>
+        </div>
+
+        <h3>Casa à Venda - Cinturão Verde, Três Corações</h3>
+
+        <div class="info">
+            <div>
+                <span class="label">LOCALIZAÇÃO</span>
+                <strong>Três Corações - MG</strong>
+            </div>
+
+            <div>
+                <span class="label">VALOR</span>
+                <strong class="price">A consultar</strong>
+            </div>
+        </div>
+
+        <a class="btn"
+           href="https://mg.olx.com.br/regiao-de-pocos-de-caldas-e-varginha/imoveis/casa-a-venda-cinturao-verde-tres-coracoes-1496547652"
+           target="_blank"
+           rel="noopener noreferrer">
+           VER ANÚNCIO
+        </a>
+
+    </article>
+
+    <article class="card"
+        data-id="OLX-1541367870"
+        data-link="https://mg.olx.com.br/regiao-de-pocos-de-caldas-e-varginha/imoveis/casa-no-centro-de-tres-coracoes-mg-1541367870"
+        data-search="casa no centro de três corações mg três corações a consultar">
+
+        <div class="card-top">
+            <span class="tag">CASA</span>
+            <span class="card-id">OLX-1541367870</span>
+        </div>
+
+        <h3>Casa no Centro de Três Corações MG</h3>
+
+        <div class="info">
+            <div>
+                <span class="label">LOCALIZAÇÃO</span>
+                <strong>Três Corações - MG</strong>
+            </div>
+
+            <div>
+                <span class="label">VALOR</span>
+                <strong class="price">A consultar</strong>
+            </div>
+        </div>
+
+        <a class="btn"
+           href="https://mg.olx.com.br/regiao-de-pocos-de-caldas-e-varginha/imoveis/casa-no-centro-de-tres-coracoes-mg-1541367870"
+           target="_blank"
+           rel="noopener noreferrer">
+           VER ANÚNCIO
+        </a>
+
+    </article>
+
+    <article class="card"
+        data-id="OLX-1529565105"
+        data-link="https://mg.olx.com.br/regiao-de-pocos-de-caldas-e-varginha/imoveis/casa-de-alto-padrao-para-venda-em-tres-coracoes-mg-1529565105"
+        data-search="casa de alto padrão para venda em três corações mg três corações a consultar">
+
+        <div class="card-top">
+            <span class="tag">CASA</span>
+            <span class="card-id">OLX-1529565105</span>
+        </div>
+
+        <h3>Casa de alto padrão para venda em Três Corações MG</h3>
+
+        <div class="info">
+            <div>
+                <span class="label">LOCALIZAÇÃO</span>
+                <strong>Três Corações - MG</strong>
+            </div>
+
+            <div>
+                <span class="label">VALOR</span>
+                <strong class="price">A consultar</strong>
+            </div>
+        </div>
+
+        <a class="btn"
+           href="https://mg.olx.com.br/regiao-de-pocos-de-caldas-e-varginha/imoveis/casa-de-alto-padrao-para-venda-em-tres-coracoes-mg-1529565105"
+           target="_blank"
+           rel="noopener noreferrer">
+           VER ANÚNCIO
+        </a>
+
+    </article>
+
+    <article class="card"
+        data-id="OLX-1538700043"
+        data-link="https://mg.olx.com.br/regiao-de-pocos-de-caldas-e-varginha/imoveis/oportunidade-unica-em-tres-coracoes-mg-tipo-casa-negociacao-venda-direta-online-1538700043"
+        data-search="oportunidade única em tres coracoes - mg | tipo: casa | negociação: venda direta online tres coracoes a consultar">
+
+        <div class="card-top">
+            <span class="tag">CASA</span>
+            <span class="card-id">OLX-1538700043</span>
+        </div>
+
+        <h3>Oportunidade Única em TRES CORACOES - MG | Tipo: Casa | Negociação: Venda Direta Online</h3>
+
+        <div class="info">
+            <div>
+                <span class="label">LOCALIZAÇÃO</span>
+                <strong>Tres Coracoes - MG</strong>
+            </div>
+
+            <div>
+                <span class="label">VALOR</span>
+                <strong class="price">A consultar</strong>
+            </div>
+        </div>
+
+        <a class="btn"
+           href="https://mg.olx.com.br/regiao-de-pocos-de-caldas-e-varginha/imoveis/oportunidade-unica-em-tres-coracoes-mg-tipo-casa-negociacao-venda-direta-online-1538700043"
+           target="_blank"
+           rel="noopener noreferrer">
+           VER ANÚNCIO
+        </a>
+
+    </article>
+
+    <article class="card"
+        data-id="OLX-1511107148"
+        data-link="https://mg.olx.com.br/regiao-de-pocos-de-caldas-e-varginha/imoveis/oportunidade-unica-em-tres-coracoes-mg-tipo-casa-negociacao-licitacao-aberta-sit-1511107148"
+        data-search="oportunidade única em tres coracoes - mg | tipo: casa | negociação: licitação aberta | sit tres coracoes a consultar">
+
+        <div class="card-top">
+            <span class="tag">CASA</span>
+            <span class="card-id">OLX-1511107148</span>
+        </div>
+
+        <h3>Oportunidade Única em TRES CORACOES - MG | Tipo: Casa | Negociação: Licitação Aberta | Sit</h3>
+
+        <div class="info">
+            <div>
+                <span class="label">LOCALIZAÇÃO</span>
+                <strong>Tres Coracoes - MG</strong>
+            </div>
+
+            <div>
+                <span class="label">VALOR</span>
+                <strong class="price">A consultar</strong>
+            </div>
+        </div>
+
+        <a class="btn"
+           href="https://mg.olx.com.br/regiao-de-pocos-de-caldas-e-varginha/imoveis/oportunidade-unica-em-tres-coracoes-mg-tipo-casa-negociacao-licitacao-aberta-sit-1511107148"
+           target="_blank"
+           rel="noopener noreferrer">
+           VER ANÚNCIO
+        </a>
+
+    </article>
+
+    <article class="card"
+        data-id="OLX-1554839905"
+        data-link="https://mg.olx.com.br/regiao-de-pocos-de-caldas-e-varginha/imoveis/vende-area-total-360-metros-casa-72-metros-3dorm-bairro-novo-horizonte-tres-coracoes-mg-1554839905"
+        data-search="vende, área total: 360 metros/casa 72 metros: 3dorm,bairro:novo horizonte tres coraçoes,mg três corações a consultar">
+
+        <div class="card-top">
+            <span class="tag">CASA</span>
+            <span class="card-id">OLX-1554839905</span>
+        </div>
+
+        <h3>vende, área total: 360 metros/casa 72 metros: 3dorm,bairro:novo horizonte TRES CORAÇOES,MG</h3>
+
+        <div class="info">
+            <div>
+                <span class="label">LOCALIZAÇÃO</span>
+                <strong>Três Corações - MG</strong>
+            </div>
+
+            <div>
+                <span class="label">VALOR</span>
+                <strong class="price">A consultar</strong>
+            </div>
+        </div>
+
+        <a class="btn"
+           href="https://mg.olx.com.br/regiao-de-pocos-de-caldas-e-varginha/imoveis/vende-area-total-360-metros-casa-72-metros-3dorm-bairro-novo-horizonte-tres-coracoes-mg-1554839905"
+           target="_blank"
+           rel="noopener noreferrer">
+           VER ANÚNCIO
+        </a>
+
+    </article>
+
+    </section>
+    <div class="empty" id="empty"><h3>Nenhum imóvel encontrado.</h3><p>Tente pesquisar por outro termo.</p></div>
+</main>
+<footer>HUNTER PRO &copy; 2026<br><br>Gerado em 30/11/2026 às 23:57</footer>
+<script>
+const search=document.getElementById("search"),grid=document.getElementById("grid"),empty=document.getElementById("empty");
+search.addEventListener("input",function(){const t=this.value.toLowerCase().trim();const cards=document.querySelectorAll(".card");let n=0;cards.forEach(c=>{const m=c.dataset.search.includes(t);c.style.display=m?"block":"none";if(m)n++});empty.style.display=n===0?"block":"none"});
+</script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<body>
+  <div>
+  <script>
+  <script>
+  <div class="ugFnBG_wrapper">
+    <header class="olx-header" data-ds="DS-Header">
+      <nav class="olx-header__main-menu">
+        <div class="olx-header__primary-menu">
+        <div class="olx-header__location-fluid">
+        <nav class="olx-navbar" data-ds="DS-Navbar">
+  <div class="flex flex-col justify-between w-full h-full">
+    <main>
+      <div class="_BwYAq_advertising-pixel" testid="advertising-listing-pixel">
+        <div>
+      <div class="flex k48NYa_billboardTop">
+        <div class="flex -wplwW_advertising-placeholder" testid="advertising-placeholder">
+      <div class="t6M7Na_container">
+        <div class="wZyijW_grid">
+        <div class="_1rIjCq_wrapper">
+        <div class="BJVJ_a_default VWGXta_treeSelectionWrapper VWGXta_level1">
+  <footer class="olx-seo-footer" data-ds="DS-Footer">
+    <div class="olx-tabs" data-ds="DS-Tabs">
+      <div class="olx-tabs__navigation">
+        <div class="olx-tabs__scroll-container">
+      <div class="olx-tabs__panels">
+        <div class="olx-tabs__tabpanel olx-tabs__tabpanel--selected" data-ds="DS-TabPanel">
+        <div class="olx-tabs__tabpanel" data-ds="DS-TabPanel">
+        <div class="olx-tabs__tabpanel" data-ds="DS-TabPanel">
+    <hr class="divider w-full">
+    <div class="olx-static-footer__links-container">
+      <nav class="olx-static-footer__legal-container">
+        <div class="olx-static-footer__legal-container-links">
+    <hr class="divider w-full">
+    <div class="olx-static-footer__address-social-container">
+      <address class="olx-static-footer__legal-container-address">
+        <span class="typo-body-small olx-static-footer__legal-container-address__">
+      <nav class="olx-static-footer__social-container">
+        <a class="olx-core-link olx-core-link--grey olx-core-link--small olx-s" data-ds="DS-Footer-Link">
+        <a class="olx-core-link olx-core-link--grey olx-core-link--small olx-s" data-ds="DS-Footer-Link">
+        <a class="olx-core-link olx-core-link--grey olx-core-link--small olx-s" data-ds="DS-Footer-Link">
+        <a class="olx-core-link olx-core-link--grey olx-core-link--small olx-s" data-ds="DS-Footer-Link">
+        <a class="olx-core-link olx-core-link--grey olx-core-link--small olx-s" data-ds="DS-Footer-Link">
+        <a class="olx-core-link olx-core-link--grey olx-core-link--small olx-s" data-ds="DS-Footer-Link">
+  <script>
+  <script>

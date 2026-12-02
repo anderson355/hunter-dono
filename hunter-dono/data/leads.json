@@ -1,0 +1,488 @@
+[
+  {
+    "ID": "OLX-imovel-com-otimo-padrao-casa-no-rio-do-p",
+    "Titulo": "Imóvel com ótimo padrão Casa no Rio do Peixe, Tres Coracoes - MG, Nº 31, 3 quartos, 240m²",
+    "Preco": "R$ 92.444",
+    "Valor": 92444,
+    "Link": "https://mg.olx.com.br/regiao-de-pocos-de-caldas-e-varginha/imoveis/imovel-com-otimo-padrao-casa-no-rio-do-peixe-tres-coracoes-mg-n-31-3-quartos-240m-1556560482",
+    "Imagem": "https://img.olx.com.br/thumbs700x500/85/851643467751292.webp",
+    "Bairro": "Rio do Peixe",
+    "Cidade": "Três Corações",
+    "Descricao": "",
+    "Fonte": "OLX",
+    "DataPublicacao": "Três Corações, Rio do Peixe\n\n27 de nov, 15:47",
+    "Data": "01/12/2026 10:31",
+    "DataCaptura": "2026-12-01T10:31:31.626717",
+    "Score": 83,
+    "Categoria": "excelente",
+    "ScoreDetalhes": {
+      "score": 83,
+      "categoria": "excelente",
+      "criterios": {
+        "proprietario": {
+          "pontos": 12,
+          "max": 25,
+          "positivos": [
+            "Sem indicacao de corretor (neutro)"
+          ],
+          "negativos": []
+        },
+        "preco": {
+          "pontos": 25,
+          "max": 25,
+          "positivos": [
+            "Preco informado: R$ 92.444",
+            "Preco muito competitivo (abaixo de 50% do teto)"
+          ],
+          "negativos": []
+        },
+        "qualidade": {
+          "pontos": 11,
+          "max": 15,
+          "positivos": [
+            "Titulo descritivo",
+            "Preco informado no anuncio",
+            "2 detalhes do imovel mencionados"
+          ],
+          "negativos": [
+            "Telefone nao disponivel"
+          ]
+        },
+        "regiao": {
+          "pontos": 15,
+          "max": 15,
+          "positivos": [
+            "Localizado em Tres Coracoes",
+            "Bairro identificado: rio do peixe"
+          ],
+          "negativos": []
+        },
+        "recencia": {
+          "pontos": 10,
+          "max": 10,
+          "positivos": [
+            "Captado hoje ou ontem"
+          ],
+          "negativos": []
+        },
+        "comercial": {
+          "pontos": 10,
+          "max": 10,
+          "positivos": [
+            "Faixa de preco com alta demanda",
+            "Tipo de imovel com alta procura",
+            "Anuncio bem completo facilita negociacao"
+          ],
+          "negativos": []
+        }
+      },
+      "versao": "1.0"
+    },
+    "ScoreVersao": "1.0"
+  },
+  {
+    "ID": "OLX-imovel-em-destaque-apartamento-no-reside",
+    "Titulo": "Imóvel em destaque Apartamento no Residencial Dharma, Tres Coracoes - MG, Apto 403, 2 qua",
+    "Preco": "R$ 106.667",
+    "Valor": 106667,
+    "Link": "https://mg.olx.com.br/regiao-de-pocos-de-caldas-e-varginha/imoveis/imovel-em-destaque-apartamento-no-residencial-dharma-tres-coracoes-mg-apto-403-2-qua-1556560509",
+    "Imagem": "https://img.olx.com.br/thumbs700x500/46/467601461325287.webp",
+    "Bairro": "Residencial Dharma",
+    "Cidade": "Três Corações",
+    "Descricao": "",
+    "Fonte": "OLX",
+    "DataPublicacao": "Três Corações, Residencial Dharma\n\n27 de nov, 15:47",
+    "Data": "01/12/2026 10:31",
+    "DataCaptura": "2026-12-01T10:31:37.556156",
+    "Score": 78,
+    "Categoria": "alta",
+    "ScoreDetalhes": {
+      "score": 78,
+      "categoria": "alta",
+      "criterios": {
+        "proprietario": {
+          "pontos": 12,
+          "max": 25,
+          "positivos": [
+            "Sem indicacao de corretor (neutro)"
+          ],
+          "negativos": []
+        },
+        "preco": {
+          "pontos": 25,
+          "max": 25,
+          "positivos": [
+            "Preco informado: R$ 106.667",
+            "Preco muito competitivo (abaixo de 50% do teto)"
+          ],
+          "negativos": []
+        },
+        "qualidade": {
+          "pontos": 8,
+          "max": 15,
+          "positivos": [
+            "Titulo descritivo",
+            "Preco informado no anuncio"
+          ],
+          "negativos": [
+            "Telefone nao disponivel",
+            "Sem detalhes (quartos, area, etc)"
+          ]
+        },
+        "regiao": {
+          "pontos": 15,
+          "max": 15,
+          "positivos": [
+            "Localizado em Tres Coracoes",
+            "Bairro identificado: residencial dharma"
+          ],
+          "negativos": []
+        },
+        "recencia": {
+          "pontos": 10,
+          "max": 10,
+          "positivos": [
+            "Captado hoje ou ontem"
+          ],
+          "negativos": []
+        },
+        "comercial": {
+          "pontos": 8,
+          "max": 10,
+          "positivos": [
+            "Faixa de preco com alta demanda",
+            "Tipo de imovel com alta procura"
+          ],
+          "negativos": []
+        }
+      },
+      "versao": "1.0"
+    },
+    "ScoreVersao": "1.0"
+  },
+  {
+    "ID": "OLX-imovel-pronto-para-negociar-casa-no-sao-",
+    "Titulo": "Imóvel pronto para negociar Casa no Sao Conrado, Tres Coracoes - MG, Nº 779, 2 quartos, 1",
+    "Preco": "R$ 135.000",
+    "Valor": 135000,
+    "Link": "https://mg.olx.com.br/regiao-de-pocos-de-caldas-e-varginha/imoveis/imovel-pronto-para-negociar-casa-no-sao-conrado-tres-coracoes-mg-n-779-2-quartos-1-1556385446",
+    "Imagem": "https://img.olx.com.br/thumbs700x500/27/271667468752359.webp",
+    "Bairro": "Morada do Sol",
+    "Cidade": "Três Corações",
+    "Descricao": "",
+    "Fonte": "OLX",
+    "DataPublicacao": "Três Corações, Morada do Sol\n\n27 de nov, 02:15",
+    "Data": "01/12/2026 10:31",
+    "DataCaptura": "2026-12-01T10:31:38.844124",
+    "Score": 79,
+    "Categoria": "alta",
+    "ScoreDetalhes": {
+      "score": 79,
+      "categoria": "alta",
+      "criterios": {
+        "proprietario": {
+          "pontos": 12,
+          "max": 25,
+          "positivos": [
+            "Sem indicacao de corretor (neutro)"
+          ],
+          "negativos": []
+        },
+        "preco": {
+          "pontos": 25,
+          "max": 25,
+          "positivos": [
+            "Preco informado: R$ 135.000",
+            "Preco muito competitivo (abaixo de 50% do teto)"
+          ],
+          "negativos": []
+        },
+        "qualidade": {
+          "pontos": 9,
+          "max": 15,
+          "positivos": [
+            "Titulo descritivo",
+            "Preco informado no anuncio",
+            "1 detalhe do imovel mencionado"
+          ],
+          "negativos": [
+            "Telefone nao disponivel"
+          ]
+        },
+        "regiao": {
+          "pontos": 15,
+          "max": 15,
+          "positivos": [
+            "Localizado em Tres Coracoes",
+            "Bairro identificado: morada do sol"
+          ],
+          "negativos": []
+        },
+        "recencia": {
+          "pontos": 10,
+          "max": 10,
+          "positivos": [
+            "Captado hoje ou ontem"
+          ],
+          "negativos": []
+        },
+        "comercial": {
+          "pontos": 8,
+          "max": 10,
+          "positivos": [
+            "Faixa de preco com alta demanda",
+            "Tipo de imovel com alta procura"
+          ],
+          "negativos": []
+        }
+      },
+      "versao": "1.0"
+    },
+    "ScoreVersao": "1.0"
+  },
+  {
+    "ID": "OLX-casa-venda-em-tres-coracoes-2-quartos-60",
+    "Titulo": "CASA À VENDA EM TRÊS CORAÇÕES - 2 quartos | 60 m²",
+    "Preco": "R$ 250.000",
+    "Valor": 250000,
+    "Link": "https://mg.olx.com.br/regiao-de-pocos-de-caldas-e-varginha/imoveis/casa-venda-em-tres-coracoes-2-quartos-60-m-1524885961",
+    "Imagem": "https://img.olx.com.br/thumbs700x500/68/681641198889759.webp",
+    "Bairro": "Jardim Paraíso",
+    "Cidade": "Três Corações",
+    "Descricao": "",
+    "Fonte": "OLX",
+    "DataPublicacao": "Três Corações, Jardim Paraíso\n\n28 de nov, 11:08",
+    "Data": "01/12/2026 10:31",
+    "DataCaptura": "2026-12-01T10:31:53.559173",
+    "Score": 83,
+    "Categoria": "excelente",
+    "ScoreDetalhes": {
+      "score": 83,
+      "categoria": "excelente",
+      "criterios": {
+        "proprietario": {
+          "pontos": 12,
+          "max": 25,
+          "positivos": [
+            "Sem indicacao de corretor (neutro)"
+          ],
+          "negativos": []
+        },
+        "preco": {
+          "pontos": 25,
+          "max": 25,
+          "positivos": [
+            "Preco informado: R$ 250.000",
+            "Preco muito competitivo (abaixo de 50% do teto)"
+          ],
+          "negativos": []
+        },
+        "qualidade": {
+          "pontos": 11,
+          "max": 15,
+          "positivos": [
+            "Titulo descritivo",
+            "Preco informado no anuncio",
+            "2 detalhes do imovel mencionados"
+          ],
+          "negativos": [
+            "Telefone nao disponivel"
+          ]
+        },
+        "regiao": {
+          "pontos": 15,
+          "max": 15,
+          "positivos": [
+            "Localizado em Tres Coracoes",
+            "Bairro identificado: jardim paraíso"
+          ],
+          "negativos": []
+        },
+        "recencia": {
+          "pontos": 10,
+          "max": 10,
+          "positivos": [
+            "Captado hoje ou ontem"
+          ],
+          "negativos": []
+        },
+        "comercial": {
+          "pontos": 10,
+          "max": 10,
+          "positivos": [
+            "Faixa de preco com alta demanda",
+            "Tipo de imovel com alta procura",
+            "Anuncio bem completo facilita negociacao"
+          ],
+          "negativos": []
+        }
+      },
+      "versao": "1.0"
+    },
+    "ScoreVersao": "1.0"
+  },
+  {
+    "ID": "OLX-casa-com-3-quartos-sendo-uma-suite-com-h",
+    "Titulo": "Casa com 3 quartos sendo uma suíte com hidro em terreno de 357 m² no Parque Bandeirantes",
+    "Preco": "R$ 430.000",
+    "Valor": 430000,
+    "Link": "https://mg.olx.com.br/regiao-de-pocos-de-caldas-e-varginha/imoveis/casa-com-3-quartos-sendo-uma-suite-com-hidro-em-terreno-de-357-m-no-parque-bandeirantes-1539648884",
+    "Imagem": "https://img.olx.com.br/thumbs700x500/22/220691218982831.webp",
+    "Bairro": "Parque Bandeirantes",
+    "Cidade": "Três Corações",
+    "Descricao": "",
+    "Fonte": "OLX",
+    "DataPublicacao": "Três Corações, Parque Bandeirantes\n\n28 de set, 15:11",
+    "Data": "01/12/2026 10:31",
+    "DataCaptura": "2026-12-01T10:31:55.458452",
+    "Score": 60,
+    "Categoria": "alta",
+    "ScoreDetalhes": {
+      "score": 60,
+      "categoria": "alta",
+      "criterios": {
+        "proprietario": {
+          "pontos": 12,
+          "max": 25,
+          "positivos": [
+            "Sem indicacao de corretor (neutro)"
+          ],
+          "negativos": []
+        },
+        "preco": {
+          "pontos": 10,
+          "max": 25,
+          "positivos": [
+            "Preco informado: R$ 430.000",
+            "Preco proximo ao teto"
+          ],
+          "negativos": []
+        },
+        "qualidade": {
+          "pontos": 11,
+          "max": 15,
+          "positivos": [
+            "Titulo descritivo",
+            "Preco informado no anuncio",
+            "3 detalhes do imovel mencionados"
+          ],
+          "negativos": [
+            "Telefone nao disponivel"
+          ]
+        },
+        "regiao": {
+          "pontos": 10,
+          "max": 15,
+          "positivos": [
+            "Bairro identificado: parque bandeirantes"
+          ],
+          "negativos": [
+            "Cidade nao confirmada explicitamente no texto"
+          ]
+        },
+        "recencia": {
+          "pontos": 10,
+          "max": 10,
+          "positivos": [
+            "Captado hoje ou ontem"
+          ],
+          "negativos": []
+        },
+        "comercial": {
+          "pontos": 7,
+          "max": 10,
+          "positivos": [
+            "Tipo de imovel com alta procura",
+            "Anuncio bem completo facilita negociacao"
+          ],
+          "negativos": [
+            "Faixa de preco com menos compradores"
+          ]
+        }
+      },
+      "versao": "1.0"
+    },
+    "ScoreVersao": "1.0"
+  },
+  {
+    "ID": "OLX-casa-residencial-3-dormitorio-s-1-vaga-s",
+    "Titulo": "Casa, Residencial, 3 dormitório(s), 1 vaga(s) de garagem - 60m² - faça sua proposta",
+    "Preco": "R$ 160.000",
+    "Valor": 160000,
+    "Link": "https://mg.olx.com.br/regiao-de-pocos-de-caldas-e-varginha/imoveis/casa-residencial-3-dormitorio-s-1-vaga-s-de-garagem-60m-faca-sua-proposta-1519396359",
+    "Imagem": "https://img.olx.com.br/thumbs700x500/25/252614543425726.webp",
+    "Bairro": "Vila Amoreli",
+    "Cidade": "Três Corações",
+    "Descricao": "",
+    "Fonte": "OLX",
+    "DataPublicacao": "Três Corações, Vila Amoreli\n\n19 de nov, 10:45",
+    "Data": "01/12/2026 10:31",
+    "DataCaptura": "2026-12-01T10:31:59.337031",
+    "Score": 76,
+    "Categoria": "alta",
+    "ScoreDetalhes": {
+      "score": 76,
+      "categoria": "alta",
+      "criterios": {
+        "proprietario": {
+          "pontos": 12,
+          "max": 25,
+          "positivos": [
+            "Sem indicacao de corretor (neutro)"
+          ],
+          "negativos": []
+        },
+        "preco": {
+          "pontos": 25,
+          "max": 25,
+          "positivos": [
+            "Preco informado: R$ 160.000",
+            "Preco muito competitivo (abaixo de 50% do teto)"
+          ],
+          "negativos": []
+        },
+        "qualidade": {
+          "pontos": 11,
+          "max": 15,
+          "positivos": [
+            "Titulo descritivo",
+            "Preco informado no anuncio",
+            "2 detalhes do imovel mencionados"
+          ],
+          "negativos": [
+            "Telefone nao disponivel"
+          ]
+        },
+        "regiao": {
+          "pontos": 10,
+          "max": 15,
+          "positivos": [
+            "Bairro identificado: vila amoreli"
+          ],
+          "negativos": [
+            "Cidade nao confirmada explicitamente no texto"
+          ]
+        },
+        "recencia": {
+          "pontos": 10,
+          "max": 10,
+          "positivos": [
+            "Captado hoje ou ontem"
+          ],
+          "negativos": []
+        },
+        "comercial": {
+          "pontos": 8,
+          "max": 10,
+          "positivos": [
+            "Faixa de preco com alta demanda",
+            "Tipo de imovel com alta procura"
+          ],
+          "negativos": []
+        }
+      },
+      "versao": "1.0"
+    },
+    "ScoreVersao": "1.0"
+  }
+]

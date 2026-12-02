@@ -1,0 +1,9 @@
+streamlit
+pandas
+openpyxl
+python-dotenv
+requests
+beautifulsoup4
+cloudscraper
+plotly
+playwright

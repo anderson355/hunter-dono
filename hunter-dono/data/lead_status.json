@@ -1,0 +1,21 @@
+{
+  "OLX-ADF2AE308DC3": {
+    "contacts": 1,
+    "last_contact": "2026-11-24T14:46:57-03:00",
+    "status": "NOVO"
+  },
+  "OLX-imovel-com-otimo-padrao-casa-no-rio-do-p": {
+    "status": "FECHADO",
+    "last_update": "2026-12-01T10:35:50.785574",
+    "contacts": 3,
+    "last_contact": "2026-12-01T17:51:31.521459"
+  },
+  "OLX-casa-venda-em-tres-coracoes-2-quartos-60": {
+    "status": "EM CONTATO",
+    "last_update": "2026-12-01T17:52:00.825544"
+  },
+  "OLX-imovel-pronto-para-negociar-casa-no-sao-": {
+    "status": "NEGOCIANDO",
+    "last_update": "2026-12-01T17:52:04.793070"
+  }
+}
